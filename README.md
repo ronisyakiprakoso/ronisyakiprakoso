@@ -123,8 +123,8 @@
 <div align="center">
 
   <p align="center">
-    <img height="175" src="https://github-readme-stats.vercel.app/api?username=ronisyakiprakoso&show_icons=true&bg_color=06090F&title_color=00F0FF&icon_color=A855F7&text_color=E2E8F0&border_color=164E63&include_all_commits=true&count_private=true&rank_icon=github" alt="ronisyakiprakoso's GitHub Stats" />
-    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ronisyakiprakoso&layout=compact&langs_count=8&bg_color=06090F&title_color=00F0FF&text_color=E2E8F0&border_color=164E63&hide_border=false" alt="ronisyakiprakoso's Top Languages" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=ronisyakiprakoso&show_icons=true&bg_color=06090F&title_color=00F0FF&icon_color=A855F7&text_color=E2E8F0&border_color=164E63&count_private=true&rank_icon=github" alt="ronisyakiprakoso's GitHub Stats" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ronisyakiprakoso&layout=compact&langs_count=8&bg_color=06090F&title_color=00F0FF&text_color=E2E8F0&border_color=164E63&hide_border=false" alt="ronisyakiprakoso's Top Languages" />
   </p>
 
   <p align="center">
