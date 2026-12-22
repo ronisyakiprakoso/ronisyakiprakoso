@@ -1,7 +1,7 @@
 <div align="center">
 
-  <!-- Cyberpunk Header Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06090F,55:A855F7,100:00F0FF&height=200&section=header&text=Roni%20Syaki%20Prakoso&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Information%20Systems%20Student%20%E2%80%A2%20Universitas%20Pamulang%20(UNPAM)&descSize=16&descColor=E2E8F0&descAlignY=58&animation=fadeIn" width="100%" alt="Roni Syaki Prakoso Banner" />
+  <!-- Custom Cyberpunk SVG Banner (upload ./assets/header-banner.svg) -->
+  <img src="./assets/header-banner.svg" width="100%" alt="Roni Syaki Prakoso — Cyberpunk Profile Banner" />
 
   <!-- Dynamic Typing Headline -->
   <a href="https://github.com/ronisyakiprakoso">
@@ -14,22 +14,16 @@
 
   <!-- Profile Links -->
   <p align="center">
-    <a href="https://github.com/ronisyakiprakoso">
-      <img src="https://img.shields.io/badge/GitHub-ronisyakiprakoso-06090F?style=for-the-badge&logo=github&logoColor=00F0FF&labelColor=06090F" alt="GitHub" />
-    </a>
-    <a href="https://kumparan.com/roni-syaki-prakoso" target="_blank">
-      <img src="https://img.shields.io/badge/Essays-Kumparan-A855F7?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=06090F" alt="Kumparan" />
-    </a>
-    <a href="mailto:ronisyakiprakoso@gmail.com">
-      <img src="https://img.shields.io/badge/Email-Contact-00F0FF?style=for-the-badge&logo=gmail&logoColor=06090F&labelColor=06090F" alt="Email" />
-    </a>
+    <a href="https://github.com/ronisyakiprakoso"><img src="https://img.shields.io/badge/GitHub-ronisyakiprakoso-00F0FF?style=for-the-badge&logo=github&logoColor=00F0FF&labelColor=06090F" alt="GitHub" /></a>
+    <a href="https://kumparan.com/roni-syaki-prakoso" target="_blank"><img src="https://img.shields.io/badge/Essays-Kumparan-A855F7?style=for-the-badge&logo=readthedocs&logoColor=A855F7&labelColor=06090F" alt="Kumparan" /></a>
+    <a href="mailto:ronisyakiprakoso@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-00F0FF?style=for-the-badge&logo=gmail&logoColor=00F0FF&labelColor=06090F" alt="Email" /></a>
   </p>
 
   <img src="https://komarev.com/ghpvc/?username=ronisyakiprakoso&label=PROFILE+VIEWS&color=00F0FF&style=for-the-badge" alt="Profile Views" />
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt="Section Divider" />
 
 ## Current Mission
 
@@ -54,7 +48,7 @@
   </tr>
 </table>
 
----
+<img src="./assets/divider.svg" width="100%" alt="Section Divider" />
 
 ## Beyond Just Coding
 
@@ -65,7 +59,7 @@
 - **Reflective Writing:** Menulis sudut pandang tentang dinamika komunikasi dan kedekatan di era digital. — [Baca di Kumparan](https://kumparan.com/roni-syaki-prakoso)
 - **Network & Systems:** Nyaman mengulik simulasi jaringan, manajemen proyek, dan basis data relasional.
 
----
+<img src="./assets/divider.svg" width="100%" alt="Section Divider" />
 
 ## Tech Stack & Toolkit
 
@@ -85,7 +79,7 @@
 
 </details>
 
----
+<img src="./assets/divider.svg" width="100%" alt="Section Divider" />
 
 ## Featured Systems & Explorations
 
@@ -116,7 +110,7 @@
   </tr>
 </table>
 
----
+<img src="./assets/divider.svg" width="100%" alt="Section Divider" />
 
 ## GitHub Telemetry & Statistics
 
@@ -139,6 +133,6 @@
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F0FF,50:A855F7,100:06090F&height=110&section=footer" width="100%" alt="Footer Wave" />
+  <img src="./assets/footer-banner.svg" width="100%" alt="Footer Banner" />
 
 </div>
