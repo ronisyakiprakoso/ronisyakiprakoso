@@ -128,23 +128,12 @@
   </p>
 
   <p align="center">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=ronisyakiprakoso&background=06090F&border=164E63&stroke=A855F7&ring=00F0FF&fire=00F0FF&currStreakNum=E2E8F0&sideNums=E2E8F0&currStreakLabel=00F0FF&sideLabels=E2E8F0&dates=E2E8F0" alt="ronisyakiprakoso's Contribution Streak" />
+    <img src="https://streak-stats.demolab.com?user=ronisyakiprakoso&background=06090F&border=164E63&stroke=A855F7&ring=00F0FF&fire=00F0FF&currStreakNum=E2E8F0&sideNums=E2E8F0&currStreakLabel=00F0FF&sideLabels=E2E8F0&dates=E2E8F0" alt="ronisyakiprakoso's Contribution Streak" />
   </p>
 
   <p align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=ronisyakiprakoso&bg_color=06090F&color=00F0FF&line=A855F7&point=00F0FF&area=true&area_color=00F0FF&hide_border=false&custom_title=Contribution%20Activity%20Matrix" width="100%" alt="ronisyakiprakoso's Activity Graph" />
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ronisyakiprakoso&bg_color=06090F&color=00F0FF&line=A855F7&point=00F0FF&area=true&hide_border=false&custom_title=Contribution%20Activity%20Matrix" width="100%" alt="ronisyakiprakoso's Activity Graph" />
   </p>
-
-  <p align="center">
-    <img src="https://github-profile-trophy.vercel.app/?username=ronisyakiprakoso&theme=tokyonight&no-frame=false&no-bg=false&margin-w=10&margin-h=10&column=6&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C" alt="ronisyakiprakoso's GitHub Trophies" />
-  </p>
-
-  <!-- Auto-updated via .github/workflows/snake.yml -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ronisyakiprakoso/ronisyakiprakoso/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ronisyakiprakoso/ronisyakiprakoso/output/github-contribution-grid-snake-dark.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/ronisyakiprakoso/ronisyakiprakoso/output/github-contribution-grid-snake-dark.svg" width="100%" />
-  </picture>
 
 </div>
 
