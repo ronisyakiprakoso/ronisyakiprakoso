@@ -1,7 +1,7 @@
 <div align="center">
 
-  <!-- Custom Cyberpunk SVG Banner (upload ./assets/header-banner.svg) -->
-  <img src="./assets/header-banner.svg" width="100%" alt="Roni Syaki Prakoso — Cyberpunk Profile Banner" />
+  <!-- Cyberpunk Header Banner -->
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:06090F,48:164E63,100:06090F&height=220&section=header&text=Roni%20Syaki%20Prakoso&fontSize=44&fontColor=00F0FF&stroke=A855F7&strokeWidth=1.5&fontAlignY=42&desc=Information%20Systems%20Student%20%E2%80%A2%20Universitas%20Pamulang%20(UNPAM)&descSize=16&descColor=E2E8F0&descAlignY=64&animation=fadeIn" width="100%" alt="Roni Syaki Prakoso Banner" />
 
   <!-- Dynamic Typing Headline -->
   <a href="https://github.com/ronisyakiprakoso">
@@ -23,7 +23,7 @@
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="Section Divider" />
+---
 
 ## Current Mission
 
@@ -48,7 +48,7 @@
   </tr>
 </table>
 
-<img src="./assets/divider.svg" width="100%" alt="Section Divider" />
+---
 
 ## Beyond Just Coding
 
@@ -59,7 +59,7 @@
 - **Reflective Writing:** Menulis sudut pandang tentang dinamika komunikasi dan kedekatan di era digital. — [Baca di Kumparan](https://kumparan.com/roni-syaki-prakoso)
 - **Network & Systems:** Nyaman mengulik simulasi jaringan, manajemen proyek, dan basis data relasional.
 
-<img src="./assets/divider.svg" width="100%" alt="Section Divider" />
+---
 
 ## Tech Stack & Toolkit
 
@@ -79,7 +79,7 @@
 
 </details>
 
-<img src="./assets/divider.svg" width="100%" alt="Section Divider" />
+---
 
 ## Featured Systems & Explorations
 
@@ -110,7 +110,7 @@
   </tr>
 </table>
 
-<img src="./assets/divider.svg" width="100%" alt="Section Divider" />
+---
 
 ## GitHub Telemetry & Statistics
 
@@ -133,6 +133,6 @@
 
 <div align="center">
 
-  <img src="./assets/footer-banner.svg" width="100%" alt="Footer Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=slice&color=0:06090F,50:164E63,100:06090F&height=100&section=footer" width="100%" alt="Footer Wave" />
 
 </div>
