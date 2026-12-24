@@ -72,8 +72,8 @@
 
 | Kategori | Stack & Tools |
 | :--- | :--- |
-| **Web & Programming** | ![TypeScript](https://img.shields.io/badge/TypeScript-06090F?style=for-the-badge&logo=typescript&logoColor=3178C6&labelColor=06090F) ![JavaScript](https://img.shields.io/badge/JavaScript-06090F?style=for-the-badge&logo=javascript&logoColor=F7DF1E&labelColor=06090F) ![Next.js](https://img.shields.io/badge/Next.js-06090F?style=for-the-badge&logo=nextdotjs&logoColor=0F172A&labelColor=06090F) ![React](https://img.shields.io/badge/React-06090F?style=for-the-badge&logo=react&logoColor=0EA5E9&labelColor=06090F) ![Python](https://img.shields.io/badge/Python-06090F?style=for-the-badge&logo=python&logoColor=3776AB&labelColor=06090F) |
-| **Database & Cloud** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-06090F?style=for-the-badge&logo=postgresql&logoColor=316192&labelColor=06090F) ![Supabase](https://img.shields.io/badge/Supabase-06090F?style=for-the-badge&logo=supabase&logoColor=10B981&labelColor=06090F) ![Vercel](https://img.shields.io/badge/Vercel-06090F?style=for-the-badge&logo=vercel&logoColor=111827&labelColor=06090F) |
+| **Web & Programming** | ![TypeScript](https://img.shields.io/badge/TypeScript-06090F?style=for-the-badge&logo=typescript&logoColor=3178C6&labelColor=06090F) ![JavaScript](https://img.shields.io/badge/JavaScript-06090F?style=for-the-badge&logo=javascript&logoColor=F7DF1E&labelColor=06090F) ![Next.js](https://img.shields.io/badge/Next.js-06090F?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF&labelColor=06090F) ![React](https://img.shields.io/badge/React-06090F?style=for-the-badge&logo=react&logoColor=0EA5E9&labelColor=06090F) ![Python](https://img.shields.io/badge/Python-06090F?style=for-the-badge&logo=python&logoColor=3776AB&labelColor=06090F) |
+| **Database & Cloud** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-06090F?style=for-the-badge&logo=postgresql&logoColor=316192&labelColor=06090F) ![Supabase](https://img.shields.io/badge/Supabase-06090F?style=for-the-badge&logo=supabase&logoColor=10B981&labelColor=06090F) ![Vercel](https://img.shields.io/badge/Vercel-06090F?style=for-the-badge&logo=vercel&logoColor=FFFFFF&labelColor=06090F) |
 | **Data & BI** | ![Google Colab](https://img.shields.io/badge/Google%20Colab-06090F?style=for-the-badge&logo=googlecolab&logoColor=F9AB00&labelColor=06090F) ![Looker Studio](https://img.shields.io/badge/Looker%20Studio-06090F?style=for-the-badge&logo=google&logoColor=4285F4&labelColor=06090F) |
 | **Design, Network & Env** | ![Figma](https://img.shields.io/badge/Figma-06090F?style=for-the-badge&logo=figma&logoColor=F24E1E&labelColor=06090F) ![Git](https://img.shields.io/badge/Git-06090F?style=for-the-badge&logo=git&logoColor=F05032&labelColor=06090F) ![Postman](https://img.shields.io/badge/Postman-06090F?style=for-the-badge&logo=postman&logoColor=FF6C37&labelColor=06090F) ![Linux](https://img.shields.io/badge/Linux-06090F?style=for-the-badge&logo=linux&logoColor=FCC624&labelColor=06090F) |
 
@@ -130,6 +130,14 @@
   </p>
 
 </div>
+
+<img src="./assets/divider.svg" width="100%" alt="Section Divider" />
+
+## Recent GitHub Activity
+
+<!--START_SECTION:activity-->
+_Aktivitas terbaru akan otomatis diperbarui setelah `.github/workflows/activity.yml` dijalankan di tab Actions._
+<!--END_SECTION:activity-->
 
 <div align="center">
 
