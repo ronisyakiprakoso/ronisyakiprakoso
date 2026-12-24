@@ -122,7 +122,7 @@
   </p>
 
   <p align="center">
-    <img src="https://streak-stats.demolab.com?user=ronisyakiprakoso&background=06090F&border=164E63&stroke=A855F7&ring=00F0FF&fire=00F0FF&currStreakNum=E2E8F0&sideNums=E2E8F0&currStreakLabel=00F0FF&sideLabels=E2E8F0&dates=E2E8F0" alt="ronisyakiprakoso's Contribution Streak" />
+    <img src="https://streak-stats.demolab.com?user=ronisyakiprakoso&background=06090F&border=164E63&stroke=A855F7&ring=00F0FF&fire=00F0FF&currStreakNum=E2E8F0&sideNums=E2E8F0&currStreakLabel=00F0FF&sideLabels=E2E8F0&dates=E2E8F0&timezone=Asia%2FJakarta" alt="ronisyakiprakoso's Contribution Streak" />
   </p>
 
   <p align="center">
